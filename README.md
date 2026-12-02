@@ -1,16 +1,24 @@
-## Hi there 👋
+💜 Olá! Seja bem-vindo(a) ao meu GitHub!
 
-<!--
-**Martamoura766/Martamoura766** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Olá! Meu nome é Marta Moura, sou estudante de tecnologia e estou iniciando minha jornada no mundo da programação.
 
-Here are some ideas to get you started:
+💻 Gosto de aprender novas tecnologias, desenvolver projetos e transformar ideias em código.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💜 Tecnologias e conhecimentos
+🌐 HTML e CSS
+💜 JavaScript
+☕ Java
+⚛️ React
+📚 Atualmente estou
+Aprimorando meus conhecimentos em programação.
+Estudando novas tecnologias e ferramentas.
+Desenvolvendo projetos para colocar em prática o que estou aprendendo.
+🚀 Meu objetivo
+
+Evoluir constantemente como desenvolvedora, adquirir experiência e construir projetos que representem minha evolução na tecnologia.
+
+💜 Vamos nos conectar?
+
+![GitHub](https://img.shields.io/badge/GitHub-Martamoura766-8A2BE2?style=for-the-badge&logo=github&logoColor=white)
+
+✨ Obrigada pela visita! Fique à vontade para conhecer meus projetos.
