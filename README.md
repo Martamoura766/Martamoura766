@@ -10,6 +10,7 @@
 💜 JavaScript
 ☕ Java
 ⚛️ React
+
 📚 Atualmente estou
 
 Aprimorando meus conhecimentos em programação.
