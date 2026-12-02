@@ -15,6 +15,7 @@
 Aprimorando meus conhecimentos em programação.
 Estudando novas tecnologias e ferramentas.
 Desenvolvendo projetos para colocar em prática o que estou aprendendo.
+
 🚀 Meu objetivo
 
 Evoluir constantemente como desenvolvedora, adquirir experiência e construir projetos que representem minha evolução na tecnologia.
