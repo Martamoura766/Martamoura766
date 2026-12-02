@@ -5,6 +5,7 @@
 💻 Gosto de aprender novas tecnologias, desenvolver projetos e transformar ideias em código.
 
 💜 Tecnologias e conhecimentos
+
 🌐 HTML e CSS
 💜 JavaScript
 ☕ Java
