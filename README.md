@@ -10,6 +10,7 @@
 ☕ Java
 ⚛️ React
 📚 Atualmente estou
+
 Aprimorando meus conhecimentos em programação.
 Estudando novas tecnologias e ferramentas.
 Desenvolvendo projetos para colocar em prática o que estou aprendendo.
